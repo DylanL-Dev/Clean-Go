@@ -136,35 +136,163 @@ iframe {
 /* ==========================================================
    3. Base HTML
    ========================================================== */
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-regular);
+    line-height: 1.6;
+
+    color: var(--color-text);
+    background-color: var(--color-background);
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    text-rendering: optimizeLegibility;
+
+    overflow-x: hidden;
+}
 
 /* ==========================================================
    4. Typographie
    ========================================================== */
+/* ==========================================================
+   4. Typographie
+   ========================================================== */
+
+/* Titres */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-title);
+    font-weight: var(--fw-semibold);
+    line-height: 1.2;
+    color: var(--color-primary);
+    margin: 0;
+}
+
+/* Paragraphes */
+p {
+    margin: 0;
+    color: var(--color-text-light);
+}
+
+/* Texte en gras */
+strong,
+b {
+    font-weight: var(--fw-bold);
+}
+
+/* Texte en italique */
+em,
+i {
+    font-style: italic;
+}
+
+/* Petits textes */
+small {
+    font-size: var(--fs-sm);
+}
 
 /* ==========================================================
    5. Liens
    ========================================================== */
 
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
 /* ==========================================================
    6. Images
    ========================================================== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+picture,
+svg,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+}
 
 /* ==========================================================
    7. Listes
    ========================================================== */
 
+ul,
+ol {
+    list-style: none;
+}
+
 /* ==========================================================
    8. Sélection de texte
    ========================================================== */
+
+::selection {
+    background: var(--color-secondary);
+    color: var(--color-surface);
+}
 
 /* ==========================================================
    9. Scrollbar
    ========================================================== */
 
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-secondary);
+}
+
 /* ==========================================================
    10. Focus Accessibility
    ========================================================== */
 
+:focus-visible {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 4px;
+}
+
 /* ==========================================================
    11. Helpers globaux
    ========================================================== */
+
+.hidden {
+    display: none !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.container {
+    width: min(1200px, calc(100% - 2rem));
+    margin-inline: auto;
+}
