@@ -1,0 +1,170 @@
+/* ==========================================================
+   CLEAN & GO
+   Core CSS
+   Version : 1.0
+   ========================================================== */
+
+/* ==========================================================
+   1. Variables
+   ========================================================== */
+
+:root {
+    /* ======================================================
+       COLORS
+    ====================================================== */
+
+    --color-primary: #1b2a49;
+    --color-primary-dark: #13203a;
+
+    --color-secondary: #f48ca6;
+    --color-secondary-dark: #e36d8d;
+
+    --color-background: #fcfcfc;
+    --color-surface: #ffffff;
+
+    --color-text: #253046;
+    --color-text-light: #6e7585;
+
+    --color-border: #ececec;
+
+    --color-success: #43b581;
+    --color-warning: #f4b740;
+    --color-danger: #e74c3c;
+}
+
+/* ==========================================================
+   2. Reset
+   ========================================================== */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Suppression des marges et paddings par défaut */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Améliore le défilement */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base du document */
+html,
+body {
+    min-height: 100%;
+}
+
+/* Médias responsives */
+img,
+picture,
+svg,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+}
+
+/* Les images gardent leurs proportions */
+img {
+    height: auto;
+}
+
+/* Les formulaires héritent de la police */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Les boutons utilisent un curseur adapté */
+button {
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* Les liens héritent de la couleur */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Suppression des puces */
+ul,
+ol {
+    list-style: none;
+}
+
+/* Les tableaux utilisent tout l'espace disponible */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Les citations ne mettent pas automatiquement de guillemets */
+blockquote,
+q {
+    quotes: none;
+}
+
+/* Les éléments multimédias restent dans leur conteneur */
+iframe {
+    border: 0;
+    max-width: 100%;
+}
+
+/* Désactive les animations pour les utilisateurs qui le demandent */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* ==========================================================
+   3. Base HTML
+   ========================================================== */
+
+/* ==========================================================
+   4. Typographie
+   ========================================================== */
+
+/* ==========================================================
+   5. Liens
+   ========================================================== */
+
+/* ==========================================================
+   6. Images
+   ========================================================== */
+
+/* ==========================================================
+   7. Listes
+   ========================================================== */
+
+/* ==========================================================
+   8. Sélection de texte
+   ========================================================== */
+
+/* ==========================================================
+   9. Scrollbar
+   ========================================================== */
+
+/* ==========================================================
+   10. Focus Accessibility
+   ========================================================== */
+
+/* ==========================================================
+   11. Helpers globaux
+   ========================================================== */
